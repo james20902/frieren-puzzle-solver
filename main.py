@@ -14,8 +14,8 @@ cm_to_pixel = 1 / pixel_to_cm
 
 coordinates_cm = [
     ((piece_size / 2) + x * piece_size, (piece_size / 2) + y * piece_size)
-    for x in range(board_length)
-    for y in range(board_height)
+    for x in range(int(board_length / piece_size))
+    for y in range(int(board_height / piece_size))
 ]
 
 for coord in coordinates_cm:
